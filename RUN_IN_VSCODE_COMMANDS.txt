@@ -1,0 +1,15 @@
+Correct run commands:
+
+cd "C:\Users\hp\Desktop\26 mini project\Object_Color_Tracker_DIRECT_APPPY_FIXED"
+dir
+python -m venv .venv
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
+python app.py
+
+Open in browser:
+http://127.0.0.1:5000
+
+IMPORTANT:
+If python app.py says app.py not found, you are in the wrong folder.
+Run 'dir' and check that app.py is visible.
